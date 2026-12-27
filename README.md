@@ -1,4 +1,4 @@
-# 浜口西ライゼボックス [公式ページ](https://www.reisebox.co.jp/list/id-10220)
+# [浜口西ライゼボックス](https://www.reisebox.co.jp/list/id-10220)
 ![共有部](https://www.reisebox.co.jp/images/shopinfo/10220_3.jpg)
 ![フロア図](https://www.reisebox.co.jp/uploads/fp10220.jpg)
 
